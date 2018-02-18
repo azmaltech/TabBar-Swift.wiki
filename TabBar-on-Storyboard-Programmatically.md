@@ -4,19 +4,19 @@
         
         let first = mainStoryboard.instantiateViewController(withIdentifier: "HomeViewController") as! HomeViewController
         nav1.viewControllers = [first]
-        nav1.setNavigationBarHidden(true, animated: true)
+       // nav1.setNavigationBarHidden(true, animated: true)
         nav1.title = "first"
         
         let nav2 = UINavigationController()
         let second: HomeViewController = mainStoryboard.instantiateViewController(withIdentifier: "HomeViewController") as! HomeViewController
         nav2.viewControllers = [second]
-        nav2.setNavigationBarHidden(true, animated: true)
+       // nav2.setNavigationBarHidden(true, animated: true)
         nav2.title = "second"
         
         let nav3 = UINavigationController()
         let third = mainStoryboard.instantiateViewController(withIdentifier: "HomeViewController") as! HomeViewController
         nav3.viewControllers = [third]
-        nav3.setNavigationBarHidden(true, animated: true)
+       // nav3.setNavigationBarHidden(true, animated: true)
         nav3.title = "third"
         
         
