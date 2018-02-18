@@ -1,4 +1,5 @@
-   self.window = UIWindow(frame: UIScreen.main.bounds)
+
+        self.window = UIWindow(frame: UIScreen.main.bounds)
         let nav1 = UINavigationController()
         let mainStoryboard: UIStoryboard = UIStoryboard(name: "Main", bundle: nil)
 
@@ -14,8 +15,8 @@
         nav2.viewControllers = [second]
         //nav2.setNavigationBarHidden(true, animated: true)
        // nav2.title = "Headline"
-        first.tabBarItem.image = UIImage(named: "home")
-        first.tabBarItem.title = "Headline"
+        second.tabBarItem.image = UIImage(named: "home")
+        second.tabBarItem.title = "Headline"
         
 
         let nav3 = UINavigationController()
@@ -23,8 +24,8 @@
         nav3.viewControllers = [third]
        // nav3.setNavigationBarHidden(true, animated: true)
        // nav3.title = "Video"
-        first.tabBarItem.image = UIImage(named: "home")
-        first.tabBarItem.title = "Video"
+        third.tabBarItem.image = UIImage(named: "home")
+        third.tabBarItem.title = "Video"
 
 
 
