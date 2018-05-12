@@ -14,9 +14,11 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     window?.makeKeyAndVisible()
     
     window?.rootViewController = CustomTabBarController()
-    UINavigationBar.appearance().barTintColor = UIColor(red: 51/255, green: 90/255, blue: 149/255, alpha: 1)
-    UINavigationBar.appearance().titleTextAttributes = [NSForegroundColorAttributeName: UIColor.yellow]
-   
+
+   UINavigationBar.appearance().tintColor = UIColor.yellow
+   UINavigationBar.appearance().barTintColor = UIColor(red: 51/255, green: 90/255, blue: 149/255, alpha: 1)
+   UINavigationBar.appearance().titleTextAttributes = [NSAttributedStringKey.foregroundColor : UIColor.orange]
+        
     UITabBar.appearance().tintColor = UIColor.brown
   //  UITabBar.appearance().titleTextAttributes = [NSForegroundColorAttributeName: UIColor.white()]
     
