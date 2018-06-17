@@ -1,5 +1,5 @@
-class CustomTabBarController: UITabBarController{
-    override func viewDidLoad() {
+     class CustomTabBarController: UITabBarController{
+        override func viewDidLoad() {
         super.viewDidLoad()
 
         let controller = RegistrationViewController()
